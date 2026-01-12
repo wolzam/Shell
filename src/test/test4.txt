@@ -1,0 +1,10 @@
+./bin/test/wait 10 &
+./bin/test/wait 10 &
+./bin/test/wait_fork 4 &
+./bin/test/wait_fork 4 &
+lj
+k %3
+lj
+./bin/test/wait_fork 3 &
+lj  
+./bin/test/wait_print 4

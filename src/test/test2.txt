@@ -1,0 +1,9 @@
+./bin/test/wait_fork 6 &
+sleep 10 &
+lj
+k %1
+lj
+sleep 10 &
+sleep 10 &
+sleep 10 &
+lj
